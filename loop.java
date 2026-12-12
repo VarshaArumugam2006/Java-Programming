@@ -1,11 +1,22 @@
-public class loop{
+import java.util.Scanner;
+
+public class loop {
     public static void main(String[] args){
-        for(int i =1; i<= 10; i++){
-            if(i==5){
-                break;
-            }
-            System.out.println(i);
+        Scanner sc = new Scanner(System.in);
+        System.out.println("Enter array size:");
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        System.out.println("enter" + n + "number:");
+        for(int i = 0; i<n; i++){
+            arr[i] = sc.nextInt();
         }
+        System.out.println("Array elements are :");
+        for( int i = 0 ; i< n ; i++){
+            System.out.println(arr[i]);
+        }
+        sc.close();
+
+
     }
     
 }
