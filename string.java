@@ -1,7 +1,9 @@
 public class string {
     public static void main(String[] args){
-        String[] name = { "Varsha","Varshini","Sonika","Thilagavathi"};
-        System.out.println(name[2]);
+        String name = "ABC";
+        String city = new String("CBE");
+        System.out.println(name);
+        System.out.println(city);
     }
     
 }
