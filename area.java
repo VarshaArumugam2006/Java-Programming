@@ -1,0 +1,4 @@
+ class area {
+    double calculaterea
+    
+}
