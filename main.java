@@ -1,15 +1,12 @@
+import java.util.*;
 public class main {
-    static void change(int x){
-        x = 20;
-        System.out.println("Inside Method:" + x);
-    }
     public static void main(String[] args){
-        int a = 10;
-        System.out.println("Before method:" + a);
-        change(a);
-        System.out.println("After Method:" + a);
-        
+        ArrayList< Integer > marks = new ArrayList<>();
+        marks.add(80);
+        marks.add(90);
+        marks.add(75);
+        marks.add(85);
+        System.out.println("Student marks: " + marks);
+        System.out.println("total students counts : " + marks.size());
     }
-
-    
 }

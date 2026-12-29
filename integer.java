@@ -1,23 +1,32 @@
+import java.util.*;
 public class integer {
-    public static void main(String[]args){
-        byte age=20;
-        short year=2026;
-        int salary=25000;
-        long population=9865667789700090L;
-        float mark=85.6f;
-        double percentage=89.67891;
-        char grade ='A';
-        char section ='c';
-        boolean ispresent =true;
-        System.out.println(age);
-        System.out.println(year);
-        System.out.println(salary);
-        System.out.println(population);
-        System.out.println(mark);
-        System.out.println(percentage);
-        System.out.println(grade);
-        System.out.println(section);
-        System.out.println(ispresent);
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String input = sc.nextLine();
+        String[] numbers = input.split(" ");
+        List < Integer > validNumbers = new ArrayList <>();
+        boolean hasInvalidInputs = false;
+        for(String num : numbers){
+            try {
+                validNumbers.add(Integer.parseInt(num));
+            } catch (NumberFormatException e) {
+                hasInvalidInputs = true;
+            }
+        }
+        if(validNumbers.isEmpty()){
+            System.out.println("No valid integers to calculate average");
+        }
+        else{
+            double sum = 0;
+            for(int number : validNumbers){
+                sum += number;
+            }
+            double average = sum / validNumbers.size();
+            System.out.println("Average : " + average);
+
+        }
+        sc.close();
+
     }
     
 }
