@@ -1,43 +1,34 @@
-import java.util.Scanner;
-abstract class vehicle {
-    String brand;
-    void start() {
-        System.out.println("Vehicle Started");
+import java.util.*;
+class Employee implements Comparable<Employee> {
+    int id;
+    String name;
+    int salary;
+    Employee(int id, String name, int salary) {
+        this.id = id;
+        this.name = name;
+        this.salary = salary;
     }
-    abstract void fuelType();
-}
-class car extends vehicle {
-    void fuelType() {
-        System.out.println("Petrol");
-    }
-}
-class bike extends vehicle {
-    void fuelType() {
-        System.out.println("Petrol");
-    }
-}
 
+    public int compareTo(Employee e) {
+        return Integer.compare(this.salary, e.salary);
+    }
+}
 public class Main8 {
     public static void main(String[] args) {
 
-        Scanner sc = new Scanner(System.in);
-        vehicle v;
-        v = new car();
-        v.brand = "Toyota";
-        System.out.println("Brand: " + v.brand);
-        v.start();
-        v.fuelType();
-        System.out.println();
-        v = new bike();
-        v.brand = "Honda";
-        System.out.println("Brand: " + v.brand);
-        v.start();
-        v.fuelType();
-        System.out.println();
-       
+        ArrayList<Employee> employees = new ArrayList<>();
+
+        employees.add(new Employee(101, "Ajay", 50000));
+        employees.add(new Employee(102, "Arun", 60000));
+        employees.add(new Employee(104, "Ammu", 30000));
+        employees.add(new Employee(109, "Akash", 40000));
+
+        Collections.sort(employees);
+
+        System.out.println("Employees sorted by salary:");
+
+        for (Employee e : employees) {
+            System.out.println(e.id + " " + e.name + " " + e.salary);
+        }
     }
 }
-
-
-
-
