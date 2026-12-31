@@ -1,10 +1,14 @@
 public class method {
-        static void greet(){
-            System.out.println("Welcome to Java");
-            System.out.println("Learning Methods:");
-        }
-        public static void main(String[] args){
-            greet();
+
+    public static <T> void display(T value) {
+        System.out.println("Value : " + value);
     }
-    
+
+    public static void main(String[] args) {
+
+        display(100);
+        display("Java Program");
+        display(45.67);
+        display('A');
+    }
 }

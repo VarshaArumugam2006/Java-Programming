@@ -1,12 +1,10 @@
-import java.io.*;
-public class Main{
+interface Multiply {
+    int calculate(int a, int b);
+}
+public class Main {
     public static void main(String[] args) {
-        try {
-            FileReader file = new FileReader("test.txt");
-            System.out.println("File opened");
-            
-        } catch (Exception e) {
-            System.out.println("File not opened");
-        }
+        Multiply m = (a, b) -> a * b;
+        int result = m.calculate(10, 5);
+        System.out.println("Multiplication : " + result);
     }
 }
